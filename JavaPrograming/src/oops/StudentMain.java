@@ -10,6 +10,14 @@ public class StudentMain {
 			s1.grade= 'A';
 			s1.Data();
 		}
+		
+		Student s2 = new Student(); 
+		{
+			s2.sid = 102;
+			s2.sname= "Viresh";
+			s2.grade= 'B';
+			s2.Data();
+		}
 
 	}
 
